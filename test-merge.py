@@ -4,6 +4,12 @@ print('Этот код говорит тебе в какой ты стране �
 
 def check_county():
     print("I want type this and i type this")
+
+
+
+
+
+    
     os.system("curl https://ipinfo.io/country")
 
 check_county()
