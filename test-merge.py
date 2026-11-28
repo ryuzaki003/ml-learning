@@ -4,6 +4,7 @@ print('Этот код говорит тебе в какой ты стране �
 
 def check_county():
 <<<<<<< HEAD
+
     print("I type this and i type this")
 
 
